@@ -43,17 +43,7 @@ public sealed partial class CCVars : CVars
     ///     TODO: Move this to the proper file. I dunno which, just not the main one.
     /// </summary>
     public static readonly CVarDef<float> SiliconNpcUpdateTime =
-        CVarDef.Create("silicon.npcupdatetime", 1.5f, CVar.SERVER | CVar.REPLICATED); // DeltaV - Move IPC charge to shared
-
-    // THE DEN
-    // CVARS
-
-    public static readonly CVarDef<bool> AutoVoteEnabled =
-        CVarDef.Create("vote.autovote_enabled", true, CVar.SERVERONLY);
-
-    public static readonly CVarDef<bool> MapAutoVoteEnabled =
-        CVarDef.Create("vote.map_autovote_enabled", true, CVar.SERVERONLY);
-
-    public static readonly CVarDef<bool> PresetAutoVoteEnabled =
-        CVarDef.Create("vote.preset_autovote_enabled", true, CVar.SERVERONLY);
+        CVarDef.Create("silicon.npcupdatetime",
+            1.5f,
+            CVar.SERVER | CVar.REPLICATED); // DeltaV - Move IPC charge to shared
 }
