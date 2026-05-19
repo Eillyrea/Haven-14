@@ -8,7 +8,7 @@ using Content.Server.GameTicking;
 
 namespace Content.Server.AutoVote;
 
-public sealed class AutoVoteSystem : EntitySystem 
+public sealed class AutoVoteSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] public readonly IVoteManager _voteManager = default!;
@@ -31,7 +31,7 @@ public sealed class AutoVoteSystem : EntitySystem
         CallAutovote();
     }
 
-    public void OnPlayerJoinedLobby(PlayerJoinedLobbyEvent ev) 
+    public void OnPlayerJoinedLobby(PlayerJoinedLobbyEvent ev)
     {
         if (_shouldVoteNextJoin)
         {
@@ -48,7 +48,7 @@ public sealed class AutoVoteSystem : EntitySystem
         if (_playerManager.PlayerCount == 0)
         {
             _shouldVoteNextJoin = true;
-            _ticker.SetGamePreset("irregular-extended", false);
+            _ticker.SetGamePreset("secret", false);
             return;
         }
 
